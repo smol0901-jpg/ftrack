@@ -1,6 +1,6 @@
 /* Сервис-воркер: офлайн для сайта, агента, программы и демо. Версию кэша менять при каждой публикации. */
-const VER = 'sk-v6';
-const CORE = ["./","index.html","app.js","data/menu.js","pwa.js","manifest.webmanifest","img/blueprints/plan-top.svg","img/blueprints/haccp-zones.svg","img/blueprints/side-elevation.svg","img/blueprints/rear-section.svg","img/blueprints/staff-roles.svg","constructor/index.html","constructor/constructor.js","constructor/catalog.js","img/blueprints/section-long.svg","img/blueprints/plan-coffee.svg","img/blueprints/plan-asia.svg","img/scenes/scene-street.svg","img/scenes/scene-event.svg","img/scenes/scene-park.svg","img/scenes/liveries.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","icons/maskable-512.png"];
+const VER = 'sk-v7';
+const CORE = ["./","index.html","app.js","data/menu.js","pwa.js","manifest.webmanifest","img/blueprints/plan-top.svg","img/blueprints/haccp-zones.svg","img/blueprints/side-elevation.svg","img/blueprints/rear-section.svg","img/blueprints/staff-roles.svg","constructor/index.html","constructor/constructor.js","constructor/catalog.js","constructor/view3d.js","img/blueprints/section-long.svg","img/blueprints/plan-coffee.svg","img/blueprints/plan-asia.svg","img/scenes/scene-street.svg","img/scenes/scene-event.svg","img/scenes/scene-park.svg","img/scenes/liveries.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","icons/maskable-512.png"];
 const PAGE_FALLBACK = 'index.html';
 
 self.addEventListener('install', (e) => {
